@@ -13,8 +13,8 @@
 
 1) O comando history exibe o histórico de comandos executados no terminal.
 
-2) man <comando> 
+2) man [comando]
 
 3) rsync é uma forma de sincronizar arquivos entre servidores, onde somente as alterações são sincronizadas, não transferindo aqueles redundantes.
 
-4) tail -F <nomedoarquivo>
+4) tail -F [nomedoarquivo]
