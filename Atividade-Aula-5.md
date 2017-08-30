@@ -28,7 +28,9 @@
 
 8) **Hyperbahn** provem um serviço de exploração e roteamento para serviços de larga escala que utiliza muitos microserviços. 
 
+
 9) **Flink** é um framework livre para processamento de stream para aplicações distribuídas, de alta performance, de alta disponibilidade e stream de dados precisos.
+
 
 10) **Firebase** É uma plataforma de desenvolvimento para acelerar a criação de aplicações, resumindo diversas plataformas como Android, iOS, JavaScript e C++ em um único SDK.
 
