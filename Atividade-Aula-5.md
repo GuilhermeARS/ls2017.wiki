@@ -38,4 +38,13 @@
 
 
 # Atividade Supervisionada
-    Como desejo trabalhar na área de processo de software, cada item que possa auxiliar em cada etapa do ciclo de vida do software é um conhecimento que agrega, como os citados em App Definition & Development
+Como desejo trabalhar na área de processo de software, cada item que possa auxiliar em cada etapa do ciclo de vida do software é um conhecimento que agrega ao conhecimento pertinente a área.
+
+Como em App Definition & Development para conhecer ferramentas que auxiliam nos processos relacionados com o armazenamento e processamento de dados, bem como a gerência de configuração com ferramentas de versionamento.
+Em Orchestration & Management para os processos relacionados a gerência de infraestrutura, bem  as ferramentas que auxiliam como é gerida a forma de distribuir o acesso aos clientes.
+
+Em Runtime há a importância de entender como se gerencia dados nas nuvens, bem como as ferramentas de infraestrutura que auxiliam no gerenciamento de serviços e a rede na qual se inserem.
+
+Em Provisioning vemos ferramentas que auxiliam na infraestrutura na área de integração contínua, entrega contínua e deploy contínuo.
+
+
