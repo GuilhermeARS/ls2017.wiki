@@ -34,3 +34,8 @@
 
 10) **Firebase** É uma plataforma de desenvolvimento para acelerar a criação de aplicações, resumindo diversas plataformas como Android, iOS, JavaScript e C++ em um único SDK.
 
+## d) e) f) Estão na página https://github.com/GuilhermeARS/ls2017/wiki/Atividade-T%C3%B3picos-Aula-5
+
+
+# Atividade Supervisionada
+    Como desejo trabalhar na área de processo de software, cada item que possa auxiliar em cada etapa do ciclo de vida do software é um conhecimento que agrega, como os citados em App Definition & Development
