@@ -11,7 +11,23 @@
 
 3) **MongoDB** é uma aplicação de banco de dados noSQL, orientado a documentos, de alta performance e sem schemas. 
 
+
 4) **H2** é um sistema gerenciador de banco de dados relacional escrito em java e de código livre. Com a vantagem de ser muito mais leve que a maioria dos concorrentes, suportando as mesmas funções padrão dos mesmos.
+
 
 5) **Apache Cassandra** é um sistema de banco de dados não relacional distribuído projetado para manter grandes quantidades de dados através de muitos servidores distintos, oferecendo assim alta disponibilidade sem ponto crítico de falha onde um erro compromete todo o sistema).
 
+
+6) **Spring** é um framework de código livre para a plataforma Java. No Spring, o contêiner instancia classes de uma aplicação java, e define as dependências entre elas.
+
+
+7) **Vaaadin** é um framework de código aberto para desenvolvimento web, atuando majoritariamente no lado do servidor, e no lado cliente, Vaadin foi feito e pode ser extendido pelo GWT, e utilizando AJAX para uma experiência interativa. Seu maior recurso é a possibilidade de usar JavaEE como a única linguagem para criar conteúdo web.
+
+
+8) **Jenkins** é uma ferramenta de automação escrita em java, usada de apoio a integração contínua, e alguns pontos da entrega contínua. Possui uma grande quantidade de Plugins para as mais variadas funções.
+
+
+9) *Bamboo* é uma aplicação para apoiar a integração contínua. É baseado em um workflow bem definido, cujas etapas são: project, plan, stage, job e task.
+
+
+10) **GIT** 
