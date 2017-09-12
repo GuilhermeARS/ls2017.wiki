@@ -32,4 +32,9 @@
 
 10) **GIT** é uma ferramenta open source para controle de versão, utilizado principalmente para gerenciar o código fonte para o desenvolvimento de software, onde as mudanças podem ser rastreadas, revertidas, juntadas e etc.
 
-11) **VisualVM** é uma ferramenta que fornece uma visão detalhada sobre as aplicações java rodando nas JVM, 
+11) **VisualVM** é uma ferramenta que fornece uma visão detalhada sobre as aplicações java rodando na JVM, bem como organiza os dados obtidos pelas ferramentas da da JDK.
+
+12) ** **
+
+## c)
+As ferramentas de apoio à infraestrutura e gerência da configuração são de suma importância para a área de processos, pois, a adoção destas ferramentas mudam o paradigma do ciclo de vida do software, portanto conhecer as ferramentas que fazem a automação de alguns processos é importante.
