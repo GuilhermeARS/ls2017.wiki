@@ -30,4 +30,6 @@
 9) *Bamboo* é uma aplicação para apoiar a integração contínua. É baseado em um workflow bem definido, cujas etapas são: project, plan, stage, job e task.
 
 
-10) **GIT** 
+10) **GIT** é uma ferramenta open source para controle de versão, utilizado principalmente para gerenciar o código fonte para o desenvolvimento de software, onde as mudanças podem ser rastreadas, revertidas, juntadas e etc.
+
+11) **VisualVM** é uma ferramenta que fornece uma visão detalhada sobre as aplicações java rodando nas JVM, 
