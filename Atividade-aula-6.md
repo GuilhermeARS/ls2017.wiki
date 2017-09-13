@@ -34,7 +34,24 @@
 
 11) **VisualVM** é uma ferramenta que fornece uma visão detalhada sobre as aplicações java rodando na JVM, bem como organiza os dados obtidos pelas ferramentas da da JDK.
 
-12) ** **
+12) **Atomist** é uma ferramenta que auxilia na entrega de software em menos tempo e respostas mais rápidas aos eventos operacionais. Ao automatizar tarefas, integrar ferramentas e fornecer informações oportunas, correlacionadas e acionáveis, a Atomist torna a entrega de software mais rápida e padronizada.
+
+13) **Dynatrace** é uma ferramenta de monitoramento que dá uma visão geral das aplicações, do porque de suas falhas e como prevenir de acontecer novamente. Também mostra como exatamente está sendo utilizado o ambiente e infraestrutura.
+
+14) **Amazon EC2 Container Service** é um serviço de gerenciamento de contêineres altamente escalável, compatível com contêineres do Docker. O foco é eliminar a necessidade de instalar, operar e escalar uma própria infraestrutura de gerenciamento de clusters.
+
+15) **Weka** é um pacote de software que tem como objectivo agregar algoritmos provenientes de diferentes abordagens/paradigmas na sub-área da inteligência artificial dedicada ao estudo de aprendizagem de máquina.
+
+16) **JHipster** é uma plataforma de desenvolvimento para gerar, desenvolver e implantar aplicativos Web Spring Boot + Angular e microservices.
+
+17) **Deeplearning4j ** é um conjunto de ferramentas para construção, treinamento e implantação de Redes Neurais em Java.
+
+18) **Docker** é um software que permite a criação de contêineres no qual executam softwares de recursos compartilhados, o que fornece uma camada adicional de abstração e automação de virtualização.
+
+19) **Grafana** é uma ferramenta de análise e medição. É mais comumente usado para visualizar dados de séries temporais para infra-estrutura e análise de aplicativos, mas muitos o usam em outros domínios, incluindo sensores industriais, domótica, clima e controle de processos.
+
+20) **Mercurial** é uma ferramenta de controle de versão distribuído. Foca na alta performance e escalabilidade, descentralização, desenvolvimento colaborativo distribuído, controle de arquivos textuais e binários de forma robusta, e operações avançadas de ramos.
+
 
 ## c)
 As ferramentas de apoio à infraestrutura e gerência da configuração são de suma importância para a área de processos, pois, a adoção destas ferramentas mudam o paradigma do ciclo de vida do software, portanto conhecer as ferramentas que fazem a automação de alguns processos é importante.
