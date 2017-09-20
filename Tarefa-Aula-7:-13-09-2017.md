@@ -24,3 +24,13 @@ São ferramentas para testar e medir o nível de segurança de um contêiner com
 
 ## Hyperledger 
 É uma plataforma open source para utilização de tecnologias blockchain.
+
+## Redux
+É uma plataforma de desenvolvimento para gerenciar o estado de aplicações javascript no cliente.
+
+## Vue.js
+É um framework javascript que veio como uma alternativa leve ao Angular, com uma biblioteca que oferece ferramentas para construção de aplicações web interativas.
+
+## Nightwatch
+É um framework que permite testes de aceitação automatizados para aplicações javascript, disponibilizando uma API que pode ser executada pelo Selenium.
+
