@@ -29,3 +29,6 @@ Permite visualizar informações básicas sobre aplicações que quebraram.
 
 * Monitor de recursos
 ![Monitor de recursos](https://i.imgur.com/gJXMDmm.png)
+
+* Perfil de memória
+![](https://i.imgur.com/WDIaj9e.png)
