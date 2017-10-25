@@ -20,6 +20,12 @@ O VisualVM dá uma visão do que acontece em uma thread que sofreu dump.
 * Analisa quebra de aplicação
 Permite visualizar informações básicas sobre aplicações que quebraram.
 
+## Prints
+* Visão geral do processo
+![Visão geral do processo](https://i.imgur.com/TOZxzeR.png)
 
+* Visão de threads
+![Visão de threads](https://i.imgur.com/RuQjo22.png)
 
-
+* Monitor de recursos
+![Monitor de recursos](https://i.imgur.com/gJXMDmm.png)
