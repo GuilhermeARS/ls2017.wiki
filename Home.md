@@ -14,7 +14,8 @@
 
 ### Aula 5: 30/08/2017
 [Atividades executadas na Wiki](https://github.com/GuilhermeARS/ls2017/wiki/Atividade-Aula-5)
-[Lista de ferramentas](https://github.com/GuilhermeARS/ls2017/wiki/Atividade-Tópicos-Aula-5-d)-e)-f))
+
+[Lista de ferramentas](http://bit.ly/2iiKX3E)
 
 ### Aula 6: 06/09/2017
 [Atividades executadas na Wiki](https://github.com/GuilhermeARS/ls2017/wiki/Atividade-aula-6)
@@ -30,6 +31,7 @@
 
 ### Aula 10: 04/10/2017 
 [Resultado contido no diretório](https://github.com/GuilhermeARS/ls2017/tree/master/javancss)
+
 [Atividade do SonarCloud e Travis referenciadas no Readme da página inicial](https://github.com/GuilhermeARS/ls2017/blob/master/README.md)
 
 ### Aula 11: 11/10/2017
