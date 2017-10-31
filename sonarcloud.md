@@ -23,10 +23,12 @@ Há 61 blocos duplicados, o que representa 1433 de linhas de código, ou 1,4% de
 
 6) Localize alguma duplicidade e verifique o que poderia ser feito para eliminar essa duplicidade.
 
- src/main/java/org/sonar/java/checks/naming/BadInterfaceNameCheck.java
+src/main/java/org/sonar/java/checks/naming/BadInterfaceNameCheck.java
+
 Parte desse repete em outras 2 classes, poderia ser utilizada uma superclasse com a parte repetida para evitar a duplicação.
 
 7) Qual a classe testada que possui o maior percentual de cobertura mas que é menor que 100%? 
 
 src/main/java/org/sonar/plugins/java/api/tree/BaseTreeVisitor.java
+
 Com 99.5% coberto.
