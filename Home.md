@@ -43,4 +43,5 @@
 ### Aula 13: 25/10/2017
 [Atividade sobre o relatório do Sonar sobre si na Wiki](https://github.com/GuilhermeARS/ls2017/wiki/sonarcloud)
 
-
+### Aula 14: 01/11/2017
+[Questões e relatório executados na Wiki](https://github.com/GuilhermeARS/ls2017/wiki/softvis3d)
